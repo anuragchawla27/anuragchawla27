@@ -61,5 +61,6 @@ Graduated from B.Tech (July 2026) and applying to Data Analyst, Data Scientist, 
 
 - 🌐 Portfolio: [anuragchawla27.github.io](https://anuragchawla27.github.io)
 - 💻 GitHub: [anuragchawla27](https://github.com/anuragchawla27)
-- 💼 LinkedIn: _add your link here_
-- ✉️ Email: _add your email here_
+- 💼 LinkedIn: https://www.linkedin.com/in/anurag-chawla-4a0786220/
+- ✉️ Email: anuragchawla7777@gmail.com 
+
